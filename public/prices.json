@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T21:55:34.661Z",
+  "updatedAt": "2026-12-01T03:49:52.905Z",
   "anchors": {
     "wti": {
       "price": 82.24,
@@ -36,11 +36,11 @@
       "live": true
     },
     "aeco": {
-      "price": 1.18,
+      "price": 1.17,
       "change": 0.02,
       "pctChange": 0.61,
       "asOf": "2026-11-24",
-      "diffVsHh": -2.12,
+      "diffVsHh": -2.13,
       "diffMonth": "2026-09",
       "source": "Live Henry Hub + Alberta Gov 2026-09 differential",
       "live": true
