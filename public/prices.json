@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-01T03:49:52.905Z",
+  "updatedAt": "2026-12-03T15:50:38.119Z",
   "anchors": {
     "wti": {
-      "price": 82.24,
-      "change": 0.82,
-      "pctChange": 1.01,
-      "asOf": "2026-11-24",
+      "price": 86.72,
+      "change": 3.95,
+      "pctChange": 4.77,
+      "asOf": "2026-12-01",
       "source": "EIA (Cushing, OK spot)",
       "live": true
     },
     "brent": {
-      "price": 91.8,
-      "change": 0.6,
-      "pctChange": 0.66,
-      "asOf": "2026-11-24",
+      "price": 98.28,
+      "change": -0.85,
+      "pctChange": -0.86,
+      "asOf": "2026-12-01",
       "source": "EIA (Europe Brent spot)",
       "live": true
     },
     "hh": {
-      "price": 3.3,
-      "change": 0.02,
-      "pctChange": 0.61,
-      "asOf": "2026-11-24",
+      "price": 3.14,
+      "change": 0.04,
+      "pctChange": 1.29,
+      "asOf": "2026-12-01",
       "source": "EIA (Henry Hub spot)",
       "live": true
     },
     "wcs": {
-      "price": 60.63,
-      "change": 0.82,
-      "pctChange": 1.01,
-      "asOf": "2026-11-24",
+      "price": 65.11,
+      "change": 3.95,
+      "pctChange": 4.77,
+      "asOf": "2026-12-01",
       "diffVsWti": -21.61,
       "diffMonth": "2026-10",
       "source": "Live WTI + Alberta Gov 2026-10 differential",
       "live": true
     },
     "aeco": {
-      "price": 1.17,
-      "change": 0.02,
-      "pctChange": 0.61,
-      "asOf": "2026-11-24",
-      "diffVsHh": -2.13,
+      "price": 0.98,
+      "change": 0.04,
+      "pctChange": 1.29,
+      "asOf": "2026-12-01",
+      "diffVsHh": -2.16,
       "diffMonth": "2026-09",
       "source": "Live Henry Hub + Alberta Gov 2026-09 differential",
       "live": true
