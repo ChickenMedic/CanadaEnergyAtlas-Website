@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T21:44:35.814Z",
+  "updatedAt": "2026-12-17T18:22:27.330Z",
   "anchors": {
     "wti": {
-      "price": 84.21,
-      "change": 0.63,
-      "pctChange": 0.75,
-      "asOf": "2026-12-08",
+      "price": 77.73,
+      "change": -1.46,
+      "pctChange": -1.84,
+      "asOf": "2026-12-15",
       "source": "EIA (Cushing, OK spot)",
       "live": true
     },
@@ -26,10 +26,10 @@
       "live": true
     },
     "wcs": {
-      "price": 62.6,
-      "change": 0.63,
-      "pctChange": 0.75,
-      "asOf": "2026-12-08",
+      "price": 56.12,
+      "change": -1.46,
+      "pctChange": -1.84,
+      "asOf": "2026-12-15",
       "diffVsWti": -21.61,
       "diffMonth": "2026-10",
       "source": "Live WTI + Alberta Gov 2026-10 differential",
